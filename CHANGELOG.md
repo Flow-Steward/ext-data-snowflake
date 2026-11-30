@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.17 - 2026-11-30
+
+- Update the 18 linked AWS SDK for Go v2 modules and Smithy Go to v1.28.11.
+- Rebuild both Linux targets from the updated Go module lock.
+
 ## 1.3.16 - 2026-11-26
 
 - Update the 18 linked AWS SDK for Go v2 modules, including S3 Transfer Manager v0.5.13 and S3 v1.116.1.
