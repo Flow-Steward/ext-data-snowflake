@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.18 - 2026-12-01
+
+- Update S3 to v1.117.0, S3 Transfer Manager to v0.5.15, and JWT to v5.4.0.
+- Rebuild Linux AMD64 and ARM64 from the updated Go module lock.
+
 ## 1.3.17 - 2026-11-30
 
 - Update the 18 linked AWS SDK for Go v2 modules and Smithy Go to v1.28.11.
