@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.19 - 2026-12-02
+
+- Update the linked AWS SDK for Go v2 and Smithy modules, Azure Blob Storage, and Enterprise Certificate Proxy.
+- Rebuild Linux AMD64 and ARM64 from the updated Go module lock.
+
 ## 1.3.18 - 2026-12-01
 
 - Update S3 to v1.117.0, S3 Transfer Manager to v0.5.15, and JWT to v5.4.0.
