@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.20 - 2026-12-04
+
+- Update pinned MCP Toolbox to v1.19.0 and preserve the approved Snowflake SQL and OCSP profiles.
+- Update OpenTelemetry, Cloud SQL, Gen AI, GAX, LZ4, and the AWS SDK configuration and transfer manager.
+- Rebuild Linux AMD64 and ARM64 from the reviewed Go module lock.
+
 ## 1.3.19 - 2026-12-02
 
 - Update the linked AWS SDK for Go v2 and Smithy modules, Azure Blob Storage, and Enterprise Certificate Proxy.
