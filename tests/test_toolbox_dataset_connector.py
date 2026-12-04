@@ -907,8 +907,8 @@ def test_packaged_toolbox_artifacts_are_pinned_and_bounded() -> None:
 
     assert provenance["name"] == "MCP Toolbox for Databases"
     assert provenance["version"] == "1.18.0"
-    assert provenance["tag"] == "v1.18.0"
-    assert provenance["commit"] == "24762d91babd43d91afc3daeeece1cb446266c54"
+    assert provenance["tag"] == "v1.19.0"
+    assert provenance["commit"] == "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e"
     assert provenance["source_url"] == "https://github.com/googleapis/mcp-toolbox"
     assert provenance["build"]["targets"] == sorted(expected)
     if VARIANT:
@@ -980,7 +980,9 @@ def test_packaged_toolbox_registers_every_declared_runtime_source(
         timeout=10,
     )
 
-    assert "unknown source type" not in (completed.stderr or completed.stdout).lower()
+    output = (completed.stderr + completed.stdout).lower()
+    assert "error setting up opentelemetry" not in output, output
+    assert "unknown source type" not in output, output
 
 
 @pytest.mark.packaged
@@ -2090,9 +2092,17 @@ def test_toolbox_stdio_disables_startup_version_network_check(monkeypatch) -> No
     monkeypatch.setattr(module, "_TOOLBOX_COMMAND_OVERRIDE", [sys.executable, str(FAKE_TOOLBOX)])
     config = {
         "prebuilt": sorted(OFFERED_PREBUILTS)[0],
-        "host": "localhost", "database": "test", "user": "test",
+        "host": "localhost",
+        "database": "test",
+        "user": "test",
     }
     module._invoke_toolbox(config, {}, "list_tables", timeout_seconds=2)
-    assert captured == [[sys.executable, str(FAKE_TOOLBOX),
-                         f"--prebuilt={module._runtime_prebuilt(config)}",
-                         "--stdio", "--disable-version-check"]]
+    assert captured == [
+        [
+            sys.executable,
+            str(FAKE_TOOLBOX),
+            f"--prebuilt={module._runtime_prebuilt(config)}",
+            "--stdio",
+            "--disable-version-check",
+        ]
+    ]
