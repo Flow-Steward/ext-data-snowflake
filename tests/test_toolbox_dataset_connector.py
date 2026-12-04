@@ -980,7 +980,9 @@ def test_packaged_toolbox_registers_every_declared_runtime_source(
         timeout=10,
     )
 
-    assert "unknown source type" not in (completed.stderr or completed.stdout).lower()
+    output = (completed.stderr + completed.stdout).lower()
+    assert "error setting up opentelemetry" not in output, output
+    assert "unknown source type" not in output, output
 
 
 @pytest.mark.packaged

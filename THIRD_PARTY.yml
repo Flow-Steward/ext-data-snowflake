@@ -29,7 +29,7 @@ build:
   network_at_install_or_runtime: false
   dependency_patches:
   - path: scripts/patches/0002-go-security-baseline.patch
-    purpose: Apply reviewed module security floors while preserving pinned Toolbox source and native SQL controls.
+    purpose: Apply reviewed module security floors and align Toolbox resource telemetry with the OpenTelemetry SDK schema.
   - path: scripts/patches/0003-approved-prebuilt-profiles.patch
     purpose: Freeze approved prebuilt YAML from v1.3.0 while preserving v1.19.0 implementation identity.
   - path: scripts/patches/0004-snowflake-ocsp-compatibility.patch
