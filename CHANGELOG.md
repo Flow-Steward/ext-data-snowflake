@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.21 - 2026-12-05
+
+- Update OpenTelemetry contrib instrumentation and propagators and golang.org/x/crypto in both Linux builds.
+
 ## 1.3.20 - 2026-12-04
 
 - Update pinned MCP Toolbox to v1.19.0 and preserve the approved Snowflake SQL and OCSP profiles.
