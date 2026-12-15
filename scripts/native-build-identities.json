@@ -9,6 +9,6 @@
   "profile_patch_sha256": "2b6d8c0287eaef32fe1af60751b8afbbe25c52ba45d565aa851ef229c8999ec9",
   "revision": 15,
   "go_image_role": "bootstrap",
-  "go_toolchain_installer_sha256": "03df6e81a12a9e544bbd53e5012b29764f208da2a5a91a7b6134708619180d8f",
+  "go_toolchain_installer_sha256": "bd462cc85fcdf30151038e5435af696b3e18a3698dfc3ac3bf8f7315f5c15f72",
   "go_toolchain_sources_sha256": "68f9ba78ea8b6eb9cbd64df0ea122cac80c04fda9da1ddf7657d0bcf9ba25314"
 }
