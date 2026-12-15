@@ -3,7 +3,7 @@ Copyright 2026 Flow Steward contributors
 
 This extension packages MCP Toolbox for Databases 1.18.0 from
 https://github.com/googleapis/mcp-toolbox at commit
-e396fc7d4787ac3aaa9b369764d91e4f9241ba9e.
+a06773c5df4df550eec0bc52e43f3d336a70c5b5.
 
 MCP Toolbox for Databases is Copyright 2024 Google LLC and is licensed under
 the Apache License, Version 2.0. The complete license text is included in
@@ -14,7 +14,7 @@ scripts/patches/0001-flowsteward-driver-bound-query-params.patch so saved-query
 values reach native RunSQL driver parameters without SQL interpolation. The
 reproducible Docker build verifies the pinned commit, checks and applies the
 patch and scripts/patches/0002-go-security-baseline.patch (pinning
-gosnowflake/v2 v2.4.0 to fix CVE-2026-86597), runs the affected Go tests,
+gosnowflake/v2 v2.4.1 to fix CVE-2026-86597), runs the affected Go tests,
 registers only Snowflake, and builds both portable
 Linux targets. Build tools and checksums are recorded in THIRD_PARTY.yml and
 SHA256SUMS.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.22 - 2026-12-15
+
+- Update Toolbox to v1.20.0, Go to 1.27.5, the Snowflake driver to v2.4.1 and the reviewed cloud, authentication and telemetry modules for both Linux targets.
+
 ## 1.3.21 - 2026-12-05
 
 - Update OpenTelemetry contrib instrumentation and propagators and golang.org/x/crypto in both Linux builds.

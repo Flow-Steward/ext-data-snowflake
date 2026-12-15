@@ -2,7 +2,7 @@
 # Install the checksum-pinned official SDK before invoking any Go command.
 # The Docker image is a pinned Debian/bootstrap environment, not the compiler.
 set -eu
-fs_go_version=go1.27.4
+fs_go_version=go1.27.5
 case "$(uname -m)" in
   aarch64|arm64)
     fs_go_arch=arm64

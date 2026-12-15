@@ -1,14 +1,14 @@
 {
-  "toolbox_tag": "v1.19.0",
-  "toolbox_commit": "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e",
-  "go_version": "go1.27.4",
+  "toolbox_tag": "v1.20.0",
+  "toolbox_commit": "a06773c5df4df550eec0bc52e43f3d336a70c5b5",
+  "go_version": "go1.27.5",
   "go_image": "golang:1.27.3-bookworm@sha256:dc0963f32053e4bc451d24d87e3892d42d01021b61f093e98eb95c0352bb84b0",
-  "go.mod": "18f0a6bda431e72968994f13a7b85257e6f1f62ce4f6f45a62e7f4885feb3a24",
-  "go.sum": "528249690853dccd15d1290852c607eb1fd0e4b04afb456eb0713958052e0de6",
-  "module_patch_sha256": "876c239653272a9f715e01850b2b531458981caab6b4a469420beed8c396c17a",
+  "go.mod": "7e0755088b81dd3a1e76630d4d7ccbb648dd02a8c83941a164ff65d8bd71f779",
+  "go.sum": "629962ff8b77a613aaab8586b1e205011d64c6551e1f4862d8425fe661d5efc0",
+  "module_patch_sha256": "e614f7d81d66ef26c21285ad6e63a3583615689956187a16699bf860992abfdb",
   "profile_patch_sha256": "2b6d8c0287eaef32fe1af60751b8afbbe25c52ba45d565aa851ef229c8999ec9",
-  "revision": 14,
+  "revision": 15,
   "go_image_role": "bootstrap",
-  "go_toolchain_installer_sha256": "a12d9761e28980bf808a29e2898dcb9511391c1b70c06014ad49cbadfc8733c6",
-  "go_toolchain_sources_sha256": "5008b838d6855cb0d67f3100ce18a4335be04ad3b36012fcc95036e998da997e"
+  "go_toolchain_installer_sha256": "03df6e81a12a9e544bbd53e5012b29764f208da2a5a91a7b6134708619180d8f",
+  "go_toolchain_sources_sha256": "68f9ba78ea8b6eb9cbd64df0ea122cac80c04fda9da1ddf7657d0bcf9ba25314"
 }
