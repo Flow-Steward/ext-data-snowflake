@@ -30,12 +30,12 @@ def test_shipped_native_security_floors_and_provenance(target):
     assert install["sources"] == json.loads(
         (ROOT / "scripts/go-toolchain-sources.json").read_text()
     )
-    assert install["selected_sdk"]["version"] == "go1.27.4"
+    assert install["selected_sdk"]["version"] == "go1.27.5"
     sdk = install["sources"]["archives"][install["selected_sdk"]["host_arch"]]
     assert install["selected_sdk"]["url"] == sdk["url"]
     assert install["selected_sdk"]["sha256"] == sdk["sha256"]
     assert record["go_modules"] == actual["modules"]
-    assert record["go_version"] == actual["go_version"] == "go1.27.4"
+    assert record["go_version"] == actual["go_version"] == "go1.27.5"
     assert record["sha256"] == hashlib.sha256(binary.read_bytes()).hexdigest()
     assert record["size"] == binary.stat().st_size
 
