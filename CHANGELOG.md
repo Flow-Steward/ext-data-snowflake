@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.23
+
+- Update the reviewed Go module lock for `cloud.google.com/go/auth` v0.24.8, `cloud.google.com/go/cloudsqlconn` v1.27.3, `cloud.google.com/go/monitoring` v1.33.0, `cloud.google.com/go/sql` v0.9.0, `cloud.google.com/go/trace` v1.19.0, `github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream` v1.8.0, `github.com/aws/aws-sdk-go-v2/config` v1.34.1, `github.com/aws/aws-sdk-go-v2/credentials` v1.22.1, `github.com/aws/aws-sdk-go-v2/feature/ec2/imds` v1.20.15, `github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager` v0.6.8, `github.com/aws/aws-sdk-go-v2/internal/configsources` v1.5.18, `github.com/aws/aws-sdk-go-v2/internal/endpoints/v2` v2.8.18, `github.com/aws/aws-sdk-go-v2/internal/v4a` v1.5.18, `github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding` v1.13.30, `github.com/aws/aws-sdk-go-v2/service/internal/checksum` v1.11.19, `github.com/aws/aws-sdk-go-v2/service/internal/presigned-url` v1.14.18, `github.com/aws/aws-sdk-go-v2/service/internal/s3shared` v1.21.0, `github.com/aws/aws-sdk-go-v2/service/s3` v1.119.1, `github.com/aws/aws-sdk-go-v2/service/signin` v1.16.1, `github.com/aws/aws-sdk-go-v2/service/sso` v1.41.1, `github.com/aws/aws-sdk-go-v2/service/ssooidc` v1.46.1, `github.com/aws/aws-sdk-go-v2/service/sts` v1.57.1, `github.com/aws/aws-sdk-go-v2` v1.51.0, `golang.org/x/crypto` v0.62.0, `google.golang.org/genai` v1.83.0.
+- Rebuild the Linux AMD64 and ARM64 extension archives with the pinned Go toolchain.
+
 ## 1.3.22 - 2026-12-15
 
 - Update Toolbox to v1.20.0, Go to 1.27.5, the Snowflake driver to v2.4.1 and the reviewed cloud, authentication and telemetry modules for both Linux targets.
