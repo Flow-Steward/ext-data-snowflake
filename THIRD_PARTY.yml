@@ -1,7 +1,7 @@
 name: MCP Toolbox for Databases
 version: 1.18.0
-tag: v1.20.0
-commit: a06773c5df4df550eec0bc52e43f3d336a70c5b5
+tag: v1.21.0
+commit: 546b0a379687e9128fd5016205992b290969e7cf
 source_url: https://github.com/googleapis/mcp-toolbox
 license: Apache-2.0
 build:
@@ -31,7 +31,7 @@ build:
   - path: scripts/patches/0002-go-security-baseline.patch
     purpose: Apply reviewed module security floors and align Toolbox resource telemetry with the OpenTelemetry SDK schema.
   - path: scripts/patches/0003-approved-prebuilt-profiles.patch
-    purpose: Freeze approved prebuilt YAML from v1.3.0 while preserving v1.20.0 implementation identity.
+    purpose: Freeze approved prebuilt YAML from v1.3.0 while preserving v1.21.0 implementation identity.
   - path: scripts/patches/0004-snowflake-ocsp-compatibility.patch
     purpose: Retain the prior OCSP fail-open revocation checks with driver 2.4.1 defaults; preserve the existing environment opt-out.
   patched_dependencies:
@@ -64,26 +64,26 @@ build:
     github.com/MicahParks/keyfunc/v3: v3.9.2
     github.com/ajg/form: v1.9.0
     github.com/apache/arrow-go/v18: v18.9.0
-    github.com/aws/aws-sdk-go-v2: v1.51.0
-    github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream: v1.8.0
-    github.com/aws/aws-sdk-go-v2/config: v1.34.1
-    github.com/aws/aws-sdk-go-v2/credentials: v1.22.1
-    github.com/aws/aws-sdk-go-v2/feature/ec2/imds: v1.20.15
-    github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager: v0.6.8
-    github.com/aws/aws-sdk-go-v2/internal/configsources: v1.5.18
-    github.com/aws/aws-sdk-go-v2/internal/endpoints/v2: v2.8.18
-    github.com/aws/aws-sdk-go-v2/internal/v4a: v1.5.18
-    github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding: v1.13.30
-    github.com/aws/aws-sdk-go-v2/service/internal/checksum: v1.11.19
-    github.com/aws/aws-sdk-go-v2/service/internal/presigned-url: v1.14.18
-    github.com/aws/aws-sdk-go-v2/service/internal/s3shared: v1.21.0
-    github.com/aws/aws-sdk-go-v2/service/s3: v1.119.1
-    github.com/aws/aws-sdk-go-v2/service/signin: v1.16.1
-    github.com/aws/aws-sdk-go-v2/service/sso: v1.41.1
-    github.com/aws/aws-sdk-go-v2/service/ssooidc: v1.46.1
-    github.com/aws/aws-sdk-go-v2/service/sts: v1.57.1
-    github.com/aws/smithy-go: v1.31.0
-    github.com/gabriel-vasile/mimetype: v1.4.16
+    github.com/aws/aws-sdk-go-v2: v1.51.1
+    github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream: v1.8.1
+    github.com/aws/aws-sdk-go-v2/config: v1.34.2
+    github.com/aws/aws-sdk-go-v2/credentials: v1.22.2
+    github.com/aws/aws-sdk-go-v2/feature/ec2/imds: v1.20.16
+    github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager: v0.6.9
+    github.com/aws/aws-sdk-go-v2/internal/configsources: v1.5.19
+    github.com/aws/aws-sdk-go-v2/internal/endpoints/v2: v2.8.19
+    github.com/aws/aws-sdk-go-v2/internal/v4a: v1.5.19
+    github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding: v1.13.31
+    github.com/aws/aws-sdk-go-v2/service/internal/checksum: v1.11.20
+    github.com/aws/aws-sdk-go-v2/service/internal/presigned-url: v1.14.19
+    github.com/aws/aws-sdk-go-v2/service/internal/s3shared: v1.21.1
+    github.com/aws/aws-sdk-go-v2/service/s3: v1.119.2
+    github.com/aws/aws-sdk-go-v2/service/signin: v1.16.2
+    github.com/aws/aws-sdk-go-v2/service/sso: v1.41.2
+    github.com/aws/aws-sdk-go-v2/service/ssooidc: v1.46.2
+    github.com/aws/aws-sdk-go-v2/service/sts: v1.57.2
+    github.com/aws/smithy-go: v1.31.2
+    github.com/gabriel-vasile/mimetype: v1.4.17
     github.com/go-chi/httplog/v3: v3.5.0
     github.com/go-faster/errors: v0.8.0
     github.com/go-playground/locales: v0.14.2
@@ -96,14 +96,14 @@ build:
     github.com/googleapis/enterprise-certificate-proxy: v0.3.26
     github.com/googleapis/gax-go/v2: v2.27.1
     github.com/gorilla/websocket: v1.5.4-0.20240701034025-d67f41855da4
-    github.com/grpc-ecosystem/grpc-gateway/v2: v2.34.0
+    github.com/grpc-ecosystem/grpc-gateway/v2: v2.35.0
     github.com/jackc/pgx/v5: v5.13.1-0.20261201022349-91e614867db0
     github.com/jackc/puddle/v2: v2.2.4
     github.com/klauspost/cpuid/v2: v2.4.2
     github.com/leodido/go-urn: v1.5.0
     github.com/microsoft/go-mssqldb: v1.12.0
     github.com/paulmach/orb: v0.14.0
-    github.com/pierrec/lz4/v4: v4.1.35
+    github.com/pierrec/lz4/v4: v4.2.0
     github.com/redis/go-redis/v9: v9.24.1
     github.com/shopspring/decimal: v1.6.0
     github.com/snowflakedb/gosnowflake/v2: v2.4.1
@@ -129,7 +129,7 @@ build:
     golang.org/x/oauth2: v0.38.0
     golang.org/x/time: v0.16.0
     google.golang.org/api: v0.319.0
-    google.golang.org/genai: v1.83.0
+    google.golang.org/genai: v1.85.0
     github.com/andybalholm/brotli: v1.3.0
     github.com/go-chi/chi/v5: v5.5.0
     github.com/go-jose/go-jose/v4: v4.1.9
