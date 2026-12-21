@@ -52,8 +52,8 @@ def main():
         for target in TARGETS
     }
     data = {
-        "upstream_commit": "a06773c5df4df550eec0bc52e43f3d336a70c5b5",
-        "upstream_tag": "v1.20.0",
+        "upstream_commit": "546b0a379687e9128fd5016205992b290969e7cf",
+        "upstream_tag": "v1.21.0",
         "source": "https://github.com/googleapis/mcp-toolbox",
         "go_image": (
             "golang:1.27.3-bookworm@sha256:"
