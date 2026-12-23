@@ -48,14 +48,15 @@ build:
     cloud.google.com/go/iam: v1.15.1
     cloud.google.com/go/longrunning: v1.5.0
     cloud.google.com/go/monitoring: v1.33.0
+    cloud.google.com/go/secretmanager: v1.26.0
     cloud.google.com/go/spanner: v1.96.2
+    cloud.google.com/go/sql: v0.9.0
     cloud.google.com/go/trace: v1.19.0
     github.com/Azure/azure-sdk-for-go/sdk/azcore: v1.24.1
     github.com/Azure/azure-sdk-for-go/sdk/internal: v1.13.1
     github.com/Azure/azure-sdk-for-go/sdk/storage/azblob: v1.8.4
     github.com/ClickHouse/ch-go: v0.75.0
     github.com/ClickHouse/clickhouse-go/v2: v2.51.0
-    github.com/golang-jwt/jwt/v5: v5.4.0
     github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp: v1.38.0
     github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric: v0.63.0
     github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/trace: v1.39.0
@@ -63,7 +64,9 @@ build:
     github.com/MicahParks/jwkset: v0.13.0
     github.com/MicahParks/keyfunc/v3: v3.9.2
     github.com/ajg/form: v1.9.0
+    github.com/andybalholm/brotli: v1.3.0
     github.com/apache/arrow-go/v18: v18.9.0
+    github.com/apache/thrift: v0.25.0
     github.com/aws/aws-sdk-go-v2: v1.51.1
     github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream: v1.8.1
     github.com/aws/aws-sdk-go-v2/config: v1.34.2
@@ -83,14 +86,18 @@ build:
     github.com/aws/aws-sdk-go-v2/service/ssooidc: v1.46.2
     github.com/aws/aws-sdk-go-v2/service/sts: v1.57.2
     github.com/aws/smithy-go: v1.32.0
+    github.com/cenkalti/backoff/v7: v7.1.0
     github.com/gabriel-vasile/mimetype: v1.4.17
+    github.com/go-chi/chi/v5: v5.5.0
     github.com/go-chi/httplog/v3: v3.5.0
     github.com/go-faster/errors: v0.8.0
+    github.com/go-jose/go-jose/v4: v4.1.9
     github.com/go-playground/locales: v0.14.2
     github.com/go-playground/universal-translator: v0.18.2
     github.com/go-playground/validator/v10: v10.30.6
     github.com/go-sql-driver/mysql: v1.11.0
     github.com/goccy/go-json: v0.12.0
+    github.com/golang-jwt/jwt/v5: v5.4.0
     github.com/google/flatbuffers: v26.12.11+incompatible
     github.com/google/s2a-go: v0.1.11
     github.com/googleapis/enterprise-certificate-proxy: v0.3.26
@@ -99,8 +106,10 @@ build:
     github.com/grpc-ecosystem/grpc-gateway/v2: v2.35.0
     github.com/jackc/pgx/v5: v5.13.1-0.20261201022349-91e614867db0
     github.com/jackc/puddle/v2: v2.2.4
+    github.com/klauspost/compress: v1.21.0
     github.com/klauspost/cpuid/v2: v2.4.2
     github.com/leodido/go-urn: v1.5.0
+    github.com/mattn/go-runewidth: v0.0.24
     github.com/microsoft/go-mssqldb: v1.12.0
     github.com/paulmach/orb: v0.14.0
     github.com/pierrec/lz4/v4: v4.2.0
@@ -109,6 +118,7 @@ build:
     github.com/snowflakedb/gosnowflake/v2: v2.4.1
     github.com/spf13/pflag: v1.1.0
     github.com/spiffe/go-spiffe/v2: v2.9.0
+    github.com/tidwall/gjson: v1.20.0
     github.com/xdg-go/scram: v1.4.0
     go.mongodb.org/mongo-driver/v2: v2.10.1
     go.opentelemetry.io/auto/sdk: v1.2.2
@@ -120,39 +130,31 @@ build:
     go.opentelemetry.io/contrib/propagators/b3: v1.48.0
     go.opentelemetry.io/contrib/propagators/jaeger: v1.48.0
     go.opentelemetry.io/contrib/propagators/ot: v1.48.0
+    go.opentelemetry.io/otel: v1.48.0
     go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp: v1.48.0
-    go.opentelemetry.io/otel/trace: v1.48.0
+    go.opentelemetry.io/otel/exporters/otlp/otlptrace: v1.48.0
+    go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp: v1.48.0
+    go.opentelemetry.io/otel/log: v1.48.0
+    go.opentelemetry.io/otel/metric: v1.48.0
+    go.opentelemetry.io/otel/sdk: v1.48.0
     go.opentelemetry.io/otel/sdk/metric: v1.48.0
+    go.opentelemetry.io/otel/trace: v1.48.0
     go.opentelemetry.io/proto/otlp: v1.12.0
     go.uber.org/atomic: v1.12.0
     go.yaml.in/yaml/v3: v3.0.6
-    golang.org/x/oauth2: v0.38.0
-    golang.org/x/time: v0.16.0
-    google.golang.org/api: v0.319.0
-    google.golang.org/genai: v1.85.0
-    github.com/andybalholm/brotli: v1.3.0
-    github.com/go-chi/chi/v5: v5.5.0
-    github.com/go-jose/go-jose/v4: v4.1.9
-    github.com/klauspost/compress: v1.21.0
-    go.opentelemetry.io/otel: v1.48.0
-    go.opentelemetry.io/otel/exporters/otlp/otlptrace: v1.48.0
-    go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp: v1.48.0
-    go.opentelemetry.io/otel/metric: v1.48.0
-    go.opentelemetry.io/otel/log: v1.48.0
-    go.opentelemetry.io/otel/sdk: v1.48.0
+    go.yaml.in/yaml/v4: v4.0.0
     golang.org/x/crypto: v0.62.0
+    golang.org/x/exp: v0.0.0-20261113113407-e3970619a1a4
+    golang.org/x/mod: v0.44.0
     golang.org/x/net: v0.65.0
+    golang.org/x/oauth2: v0.38.0
     golang.org/x/sys: v0.51.0
     golang.org/x/text: v0.45.0
-    google.golang.org/grpc: v1.86.0
-    github.com/apache/thrift: v0.25.0
-    cloud.google.com/go/sql: v0.9.0
-    golang.org/x/mod: v0.44.0
-    go.yaml.in/yaml/v4: v4.0.0
-    golang.org/x/exp: v0.0.0-20261113113407-e3970619a1a4
+    golang.org/x/time: v0.16.0
     golang.org/x/tools: v0.52.1-0.20261106145633-d407941a339a
-    github.com/mattn/go-runewidth: v0.0.24
-    github.com/tidwall/gjson: v1.20.0
+    google.golang.org/api: v0.319.0
+    google.golang.org/genai: v1.85.0
+    google.golang.org/grpc: v1.86.0
   linked_dependency_inventory: toolbox-provenance.json#binaries (per-target go_modules and go_version)
   security_advisory: https://github.com/advisories/GHSA-qqj6-54q6-cxv6
   driver_release_notes: https://docs.snowflake.com/en/release-notes/clients-drivers/golang-2026
